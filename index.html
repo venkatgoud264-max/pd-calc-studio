@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Practical VLSI Physical Design calculators for STA, floorplanning, power planning, placement, CTS and routing.">
+  <title>PD Calc Studio | VLSI Physical Design Tools</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">PD</span><span>PD CALC <b>STUDIO</b><small>VLSI PHYSICAL DESIGN ENGINEERING TOOLS</small></span></a>
+  <div class="top-right"><span class="live-dot"></span> LOCAL CALCULATORS <span class="version">v1.0</span></div>
+</header>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="side-label">CALCULATOR LIBRARY</div>
+    <button class="nav-item active" data-section="sta"><span>◷</span> STA & Timing <em>06</em></button>
+    <button class="nav-item" data-section="floorplan"><span>▦</span> Floorplanning <em>05</em></button>
+    <button class="nav-item" data-section="power"><span>ϟ</span> Power Planning <em>04</em></button>
+    <button class="nav-item" data-section="placement"><span>▤</span> Placement <em>04</em></button>
+    <button class="nav-item" data-section="cts"><span>⌁</span> Clock Tree (CTS) <em>03</em></button>
+    <button class="nav-item" data-section="routing"><span>⌗</span> Routing & Signoff <em>04</em></button>
+    <div class="side-note"><b>ENGINEERING NOTE</b><p>These tools perform transparent calculations using the values you enter. They are learning and estimation aids—not replacements for STA, extraction, EM/IR or signoff tools.</p></div>
+    <div class="side-footer">BUILT FOR PHYSICAL DESIGN<br>ENGINEERS & LEARNERS</div>
+  </aside>
+  <main class="main">
+    <div class="breadcrumb">PD CALC STUDIO <span>/</span> <b id="crumb">STA & TIMING</b></div>
+    <section class="welcome">
+      <div><div class="eyebrow">PHYSICAL DESIGN TOOLKIT <span>● READY</span></div><h1 id="heading">STA & Timing Calculators</h1><p id="subheading">Analyze setup, hold, clock timing and timing margins with step-by-step calculations.</p></div>
+      <div class="hero-chip"><span>⌁</span><div><b>ENGINEERING MODE</b><small>FORMULA-DRIVEN RESULTS</small></div></div>
+    </section>
+    <div class="notice"><b>ⓘ</b><span>Enter values in consistent units. Results update when you calculate. Positive setup/hold slack indicates passing timing; negative slack indicates a violation.</span></div>
+    <div id="calculator-area"></div>
+    <footer>PD CALC STUDIO <span>•</span> Independent educational calculator suite <span>•</span> No data is uploaded or stored</footer>
+  </main>
+</div>
+<script src="script.js"></script>
+</body></html>
